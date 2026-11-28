@@ -48,6 +48,10 @@ Code assistant · Dify on Azure · RAG · Evaluation
 - [audio / voice-agent-realtime](https://github.com/henrynn/audio/tree/main/voice-agent-realtime): WebRTC realtime voice assistant on Azure AI Foundry
 - [agent / observability-appinsights](https://github.com/henrynn/agent/tree/main/observability-appinsights): End-to-end tracing for agent apps
 
+#### ✍️ Writing & notes
+- Site and writing: [henrynn.github.io](https://henrynn.github.io)
+- Short notes: [til](https://github.com/henrynn/til)
+
 #### 🧰 Stack
 Azure OpenAI · Azure AI Foundry · Container Apps · Bicep · Python · TypeScript · C#
 
