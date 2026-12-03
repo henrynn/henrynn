@@ -13,7 +13,7 @@ I help enterprises and hardware products turn LLMs into production systems: agen
 ### 🤖 [Agent](https://github.com/henrynn/agent)
 Orchestration · Auth · Observability · Web search · Multi-agent
 
-**7 projects** →
+**8 projects** →
 
 </td>
 <td width="25%" valign="top">
@@ -44,6 +44,7 @@ Code assistant · Dify on Azure · RAG · Evaluation
 </table>
 
 #### ⭐ Highlights
+- [agent / bank-compliance-agent](https://github.com/henrynn/agent/tree/main/bank-compliance-agent): Multi-agent MVP for cross-border investment compliance, from regulatory monitoring to human review
 - [agent / web-search-benchmark](https://github.com/henrynn/agent/tree/main/web-search-benchmark): Grounding with Bing vs Web Search Tool vs Web IQ, with benchmark data
 - [audio / voice-agent-realtime](https://github.com/henrynn/audio/tree/main/voice-agent-realtime): WebRTC realtime voice assistant on Azure AI Foundry
 - [agent / observability-appinsights](https://github.com/henrynn/agent/tree/main/observability-appinsights): End-to-end tracing for agent apps
